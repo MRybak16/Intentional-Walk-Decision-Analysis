@@ -15,6 +15,8 @@ deploy_hosted_app.R deployed the app to Shiny.
 
 app_model.R incorporated the model into the app so it could run independently of the R session. 
 
+IBB App Example (2024 ALCS).png is a partial screenshot of the app under a prominent borderline decision: Stephen Vogt's decision to walk Juan Soto early in game 2 of the 2024 ALCS.
+
 manager_ibb_ranking.csv.xlsx and manager_ibb_rankings-reorganized.csv.xlsx provide different ways to look at manager evaluations across all recorded borderline decisions. (A borderline decision is defined as a situation when the margin of error in the win probability added calculation overlaps with 0).
 
 Here is the link to test it out! https://milesr.shinyapps.io/intentional-walk-decision/
